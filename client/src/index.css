@@ -1,0 +1,27 @@
+@import url('https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&display=swap');
+
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+@layer base {
+  body {
+    @apply bg-slate-950 text-slate-100 font-sans min-h-screen antialiased;
+    /* World-Class Aurora Dark Mode Background */
+    background-color: #050505;
+    background-image: 
+      radial-gradient(circle at 15% 50%, hsla(270, 100%, 60%, 0.15), transparent 25%),
+      radial-gradient(circle at 85% 30%, hsla(190, 100%, 50%, 0.15), transparent 25%),
+      radial-gradient(circle at 50% 80%, hsla(320, 100%, 50%, 0.1), transparent 30%);
+    background-attachment: fixed;
+  }
+}
+
+@layer utilities {
+  .glass {
+    @apply bg-slate-900/40 backdrop-blur-md border border-slate-700/50 shadow-xl;
+  }
+  .glass-card {
+    @apply bg-slate-800/50 backdrop-blur-sm border border-slate-700/50 rounded-2xl shadow-xl transition-all duration-300;
+  }
+}
